@@ -11,19 +11,19 @@ window.RESULTS = [
     period: "First month",
     goal: "Reach & sharing from month one",
     outcome: "Went viral in the very first month",
-    hero: { value: 1205454, label: "Instagram views in 30 days" },
+    hero: { value: 1252656, label: "Instagram views in 30 days" },
     metrics: [
-      { value: "844,723", label: "Unique viewers" },
-      { value: "181,808", label: "Interactions" },
-      { value: "817K", label: "Top Reel views" },
+      { value: "868,260", label: "Unique viewers" },
+      { value: "187,976", label: "Interactions" },
+      { value: "845K", label: "Top Reel views" },
       { value: "130.4K", label: "TikTok views (+5,820%)" }
     ],
     story: [
       "My first month running their social media, starting with interactive content people want to share.",
-      "A Reels-first plan (99.5% of views) built to reach new people: 96.9% of views came from non-followers.",
-      "1.2M Instagram views and 130.4K TikTok views in one month, with 254 shares on TikTok alone."
+      "A Reels-first plan (99.4% of views) built to reach new people: 96.9% of views came from non-followers.",
+      "1.25M Instagram views and 130.4K TikTok views in one month, with 254 shares on TikTok alone."
     ],
-    coverPos: "60% 40%",
+    coverPos: "50% 28%",
     shots: ["assets/results/abq-alhadaya-instagram-30d.jpg", "assets/results/abq-alhadaya-tiktok-28d.jpg"]
   },
   {
