@@ -1,11 +1,11 @@
 /*
-  Shared content for /team/ (English) and /team/ar/ (Arabic).
-  Every text field is { en, ar }. Images live in /team/assets/work/ and /assets/results/.
+  Shared content for index.html (English) and ar/index.html (Arabic).
+  Every text field is { en, ar }. Image paths are relative to the site root.
 */
 window.TEAM_DATA = {
   /* ---------- Results ---------- */
   results: [
-    /* Organic: content & social media (Ebrahim) */
+    /* Organic: content & social media */
     {
       type: "organic",
       brand: { en: "Abq Al-Hadaya", ar: "عبق الهدايا" },
@@ -20,7 +20,7 @@ window.TEAM_DATA = {
         { v: "130.4K", l: { en: "TikTok views", ar: "مشاهدة تيك توك" } }
       ],
       note: { en: "Interactive, share-first content in our very first month on the account.", ar: "محتوى تفاعلي مبني على المشاركة، من أول شهر لينا على الحساب." },
-      shots: ["/assets/results/abq-alhadaya-instagram-30d.jpg", "/assets/results/abq-alhadaya-tiktok-28d.jpg"]
+      shots: ["assets/results/abq-alhadaya-instagram-30d.jpg", "assets/results/abq-alhadaya-tiktok-28d.jpg"]
     },
     {
       type: "organic",
@@ -34,7 +34,7 @@ window.TEAM_DATA = {
         { v: "1", l: { en: "Video", ar: "فيديو" } }
       ],
       note: { en: "Idea, hook and script built around what makes people stop and watch.", ar: "فكرة وهوك وسكريبت مبنيين على اللي بيوقّف الناس ويخليهم يكملوا." },
-      shots: ["/assets/results/marketing-agency-video.jpg"]
+      shots: ["assets/results/marketing-agency-video.jpg"]
     },
     {
       type: "organic",
@@ -50,7 +50,7 @@ window.TEAM_DATA = {
         { v: "40+", l: { en: "Merchants / month", ar: "تاجر جديد في الشهر" } }
       ],
       note: { en: "Customer and merchant content for an Egyptian app entering Saudi Arabia.", ar: "محتوى للعملاء والتجار لتطبيق مصري داخل السوق السعودي." },
-      shots: ["/assets/results/easy-city-facebook-90d.jpg", "/assets/results/easy-city-tiktok.jpg", "/assets/results/easy-city-facebook-30d.jpg"]
+      shots: ["assets/results/easy-city-facebook-90d.jpg", "assets/results/easy-city-tiktok.jpg", "assets/results/easy-city-facebook-30d.jpg"]
     },
     {
       type: "organic",
@@ -64,9 +64,9 @@ window.TEAM_DATA = {
         { v: "100%", l: { en: "Class filled", ar: "الفصل اكتمل" } }
       ],
       note: { en: "Registration closed before the deadline.", ar: "التسجيل اتقفل قبل الميعاد." },
-      shots: ["/assets/results/maarifat-alkholoud-school.jpg"]
+      shots: ["assets/results/maarifat-alkholoud-school.jpg"]
     },
-    /* Paid: media buying (Amr) */
+    /* Paid: media buying */
     {
       type: "paid",
       brand: { en: "E-commerce store", ar: "متجر إلكتروني" },
@@ -81,7 +81,7 @@ window.TEAM_DATA = {
         { v: "202K", l: { en: "Clicks", ar: "ضغطة" } }
       ],
       note: { en: "Every $1 in ads came back as $24 in sales.", ar: "كل دولار اتصرف على الإعلانات رجع 24 دولار مبيعات." },
-      shots: ["/team/assets/work/snapchat-roas.webp"]
+      shots: ["assets/work/snapchat-roas.webp"]
     },
     {
       type: "paid",
@@ -97,7 +97,7 @@ window.TEAM_DATA = {
         { v: "$9.37", l: { en: "Cost per lead", ar: "تكلفة الليد" } }
       ],
       note: { en: "Real-estate buyers delivered straight to the sales team, all year long.", ar: "مشترين عقارات بيوصلوا لفريق المبيعات على مدار السنة." },
-      shots: ["/team/assets/work/snapchat-leads.webp", "/team/assets/work/snapchat-leads-table.webp", "/team/assets/work/google-ads.webp", "/team/assets/work/google-ads-2.webp"]
+      shots: ["assets/work/snapchat-leads.webp", "assets/work/snapchat-leads-table.webp", "assets/work/google-ads.webp", "assets/work/google-ads-2.webp"]
     },
     {
       type: "paid",
@@ -113,7 +113,7 @@ window.TEAM_DATA = {
         { v: "248K", l: { en: "SAR, another store", ar: "ريال، متجر تاني" } }
       ],
       note: { en: "Real monthly summaries from the stores' Salla dashboards.", ar: "ملخصات شهرية حقيقية من لوحات تحكم سلة." },
-      shots: ["/team/assets/work/salla-sales-4.webp", "/team/assets/work/salla-sales-1.webp", "/team/assets/work/salla-sales-2.webp", "/team/assets/work/salla-sales-3.webp"]
+      shots: ["assets/work/salla-sales-4.webp", "assets/work/salla-sales-1.webp", "assets/work/salla-sales-2.webp", "assets/work/salla-sales-3.webp"]
     },
     {
       type: "paid",
@@ -129,7 +129,7 @@ window.TEAM_DATA = {
         { v: "402K", l: { en: "Video views", ar: "مشاهدة فيديو" } }
       ],
       note: { en: "695 orders in under a month from one channel.", ar: "695 طلب في أقل من شهر من قناة واحدة." },
-      shots: ["/team/assets/work/snapchat-leads.webp"]
+      shots: ["assets/work/snapchat-leads.webp"]
     }
   ],
 
@@ -178,7 +178,7 @@ window.TEAM_DATA = {
       ["Abq Al-Hadaya", "عبق الهدايا"], ["Nahla Honey", "نحلة"], ["Al-Affari", "العفاري"], ["Atayeb Al-Sharq", "أطايب الشرق"],
       ["HRP", "محترفي الموارد البشرية"], ["Al-Mustaqbal Al-Hadith", "المستقبل الحديث"], ["Wad Aljaled", "واد الجليد"], ["JR Line", "جي آر لاين"],
       ["Asal Raghdan", "عسل رغدان"], ["Smart Lens", "العدسة الذكية"], ["Asr Al-Taqniyat", "عصر التقنيات"], ["Maarifat Al-Kholoud", "معارف الخلود"],
-      ["Alaa Ali", "آلاء علي"], ["Easy City", "إيزي سيتي"], ["Zikola Agency", "وكالة زيكولا"]
+      ["Alaa Ali", "آلاء علي"], ["Easy City", "إيزي سيتي"]
     ],
     eg: [
       ["Al-Quds Dental", "القدس لطب الأسنان"], ["Dr. Ahmed Amin Clinic", "عيادة د. أحمد أمين"], ["Adwaa Al-Ibtisama", "أضواء الابتسامة"],

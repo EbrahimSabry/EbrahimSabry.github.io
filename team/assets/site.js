@@ -5,6 +5,8 @@
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
   const esc = v => String(v ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const BASE = document.documentElement.dataset.base || "";
+  const U = p => /^(https?:)?\//.test(p) ? p : BASE + p;
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const T = {
     en: { proof: "View real dashboard", shots: "screenshots", organic: "Organic · 0 ads", paid: "Paid ads", eg: "Egypt", sa: "KSA",
@@ -35,7 +37,7 @@
   const rgrid = $("#rgrid");
   if (rgrid) {
     (D.results || []).forEach(r => {
-      const shots = (r.shots || []).map(src => ({ src, cap: `${t(r.brand)} · ${r.platform} · ${t(r.period)}` }));
+      const shots = (r.shots || []).map(src => ({ src: U(src), cap: `${t(r.brand)} · ${r.platform} · ${t(r.period)}` }));
       const h = r.hero || {};
       const el = document.createElement("article");
       el.className = "rcard reveal";
@@ -70,13 +72,13 @@
   /* ---------- Work gallery ---------- */
   const mgrid = $("#mgrid");
   if (mgrid) {
-    const items = (D.work || []).map(w => ({ ...w, src: `/team/assets/work/${w.img}.webp`, cap: `${t(w.c)} · ${T.cat[w.cat]} · ${T[w.m]}` }));
+    const items = (D.work || []).map(w => ({ ...w, src: U(`assets/work/${w.img}.webp`), cap: `${t(w.c)} · ${T.cat[w.cat]} · ${T[w.m]}` }));
     const LIMIT = 9;
     let filter = "all", expanded = false;
     items.forEach((w, i) => {
       const b = document.createElement("button");
       b.type = "button"; b.className = "mitem"; b.dataset.cat = w.cat; b.dataset.i = i;
-      b.innerHTML = `<img src="/team/assets/work/${esc(w.img)}-sm.webp" alt="${esc(w.cap)}" loading="lazy"><span class="mitem__cap"><b>${esc(t(w.c))}</b><span>${esc(T.cat[w.cat])} · ${esc(T[w.m])}</span></span>`;
+      b.innerHTML = `<img src="${esc(U(`assets/work/${w.img}-sm.webp`))}" alt="${esc(w.cap)}" loading="lazy"><span class="mitem__cap"><b>${esc(t(w.c))}</b><span>${esc(T.cat[w.cat])} · ${esc(T[w.m])}</span></span>`;
       mgrid.appendChild(b);
     });
     const counts = items.reduce((a, w) => (a[w.cat] = (a[w.cat] || 0) + 1, a), { all: items.length });
@@ -105,7 +107,7 @@
   }
 
   /* ---------- Client logo slides ---------- */
-  $$(".cbox__logos").forEach(b => b.addEventListener("click", () => open([{ src: b.dataset.src, cap: b.dataset.cap }], 0)));
+  $$(".cbox__logos").forEach(b => b.addEventListener("click", () => open([{ src: U(b.dataset.src), cap: b.dataset.cap }], 0)));
 
   /* ---------- Clients chips ---------- */
   Object.entries(D.clients || {}).forEach(([m, list]) => {
