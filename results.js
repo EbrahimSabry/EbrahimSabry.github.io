@@ -4,6 +4,29 @@
 */
 window.RESULTS = [
   {
+    brand: "Abq Al-Hadaya",
+    sector: "Flowers & gifts · Riyadh store",
+    country: "KSA",
+    platform: "Instagram + TikTok",
+    period: "First month",
+    goal: "Reach & sharing from month one",
+    outcome: "Went viral in the very first month",
+    hero: { value: 1205454, label: "Instagram views in 30 days" },
+    metrics: [
+      { value: "844,723", label: "Unique viewers" },
+      { value: "181,808", label: "Interactions" },
+      { value: "817K", label: "Top Reel views" },
+      { value: "130.4K", label: "TikTok views (+5,820%)" }
+    ],
+    story: [
+      "My first month running their social media, starting with interactive content people want to share.",
+      "A Reels-first plan (99.5% of views) built to reach new people: 96.9% of views came from non-followers.",
+      "1.2M Instagram views and 130.4K TikTok views in one month, with 254 shares on TikTok alone."
+    ],
+    coverPos: "60% 40%",
+    shots: ["assets/results/abq-alhadaya-instagram-30d.jpg", "assets/results/abq-alhadaya-tiktok-28d.jpg"]
+  },
+  {
     brand: "Alaa Ali",
     sector: "Saudi abaya brand · Verified on Instagram",
     country: "KSA",
@@ -69,29 +92,6 @@ window.RESULTS = [
       "One video alone generated 7.7M views and 4.3M unique viewers."
     ],
     shots: ["assets/results/marketing-agency-video.jpg"]
-  },
-  {
-    brand: "Abq Al-Hadaya",
-    sector: "Flowers & gifts · Brand-new store",
-    country: "KSA",
-    platform: "Instagram",
-    period: "First 40 days",
-    goal: "Launch a new brand from zero",
-    outcome: "No ads at all",
-    hero: { value: 931675, label: "Views" },
-    metrics: [
-      { value: "674,868", label: "Accounts reached" },
-      { value: "145,416", label: "Interactions" },
-      { value: "97.6%", label: "From non-followers" },
-      { value: "736K", label: "Top Reel views" }
-    ],
-    story: [
-      "A flower and gift brand that had been open for only 40 days.",
-      "A Reels-first plan (99.5% of views) built to reach new people every day.",
-      "Nearly a million views from social media alone, without any ads."
-    ],
-    coverPos: "60% 30%",
-    shots: ["assets/results/abq-alhadaya-flowers.jpg"]
   },
   {
     brand: "Easy City",
